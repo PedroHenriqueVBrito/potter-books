@@ -34,7 +34,7 @@ Aplicação Front-End em React que consome a [PotterAPI](https://github.com/fede
 
 ```bash
 # clonar o repositório
-git clone https://github.com/SEU-USUARIO/potter-books.git
+git clone https://github.com/PedroHenriqueVBrito/potter-books
 cd potter-books
 
 # instalar as dependências
